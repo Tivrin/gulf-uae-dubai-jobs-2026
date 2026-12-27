@@ -848,9 +848,9 @@ ${rows}
 Daily auto-updated board of **${totalJobs} live, verified UAE (Dubai & Abu Dhabi), Saudi Arabia, Qatar, Bahrain, Oman, and Kuwait direct employer roles** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
-  <a href="https://tivrin.com/ae/jobs"><img src="https://img.shields.io/badge/UAE_%26_Dubai_Jobs-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse Jobs on Tivrin" /></a>
-  <a href="https://tivrin.com/sa/jobs"><img src="https://img.shields.io/badge/Saudi_%26_Qatar-tivrin.com-111111?style=for-the-badge&logo=globe&logoColor=FACC15" alt="Explore Tivrin Hub" /></a>
+  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Install Tivrin Chrome Extension" /></a>
+  <a href="https://tivrin.com/ae/jobs"><img src="https://img.shields.io/badge/UAE_%26_Dubai_Jobs-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Browse Jobs on Tivrin" /></a>
+  <a href="https://tivrin.com/sa/jobs"><img src="https://img.shields.io/badge/Saudi_%26_Qatar-tivrin.com-111111?style=for-the-badge&logo=globe&logoColor=8FA2FF" alt="Explore Tivrin Hub" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram_Alerts-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Job Alerts" /></a>
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Tivrin iOS App" /></a>
 </p>

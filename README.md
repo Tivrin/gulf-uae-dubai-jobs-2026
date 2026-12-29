@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **244 live, verified UAE (Dubai & Abu Dhabi), Saudi Arabia, Qatar, Bahrain, Oman, and Kuwait direct employer roles** across **159 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
+Daily auto-updated board of **260 live, verified UAE (Dubai & Abu Dhabi), Saudi Arabia, Qatar, Bahrain, Oman, and Kuwait direct employer roles** across **188 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Install Tivrin Chrome Extension" /></a>
@@ -23,7 +23,7 @@ Daily auto-updated board of **244 live, verified UAE (Dubai & Abu Dhabi), Saudi 
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Verified_Openings-244-16a34a?style=flat-square" alt="Verified Openings" />
+  <img src="https://img.shields.io/badge/Verified_Openings-260-16a34a?style=flat-square" alt="Verified Openings" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_06:00_UTC-2563eb?style=flat-square" alt="Daily Auto Update" />
   <img src="https://img.shields.io/badge/Formats-Markdown_%7C_JSON_%7C_CSV-111111?style=flat-square" alt="Open Data Formats" />
 </p>
@@ -42,18 +42,18 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Mon, 28 Dec 2026 15:15:51 UTC`
-- **Live verified roles in this board:** **244** across **159** employers
+- **Last synced:** `Tue, 29 Dec 2026 14:20:02 UTC`
+- **Live verified roles in this board:** **260** across **188** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [Global Remote & UAE/GCC Jobs 2026](https://github.com/Tivrin/global-remote-jobs-2026) · [Finance, Audit & Consulting Jobs 2026](https://github.com/Tivrin/finance-ca-consulting-jobs-2026) · [AI, ML & Data Engineering Jobs 2026](https://github.com/Tivrin/ai-ml-engineering-jobs-2026) · [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
 
 | Track | Open Roles | Focus |
 | :--- | :---: | :--- |
-| [UAE (Dubai & Abu Dhabi) — Software, AI & Data](#uae-dubai--abu-dhabi--software-ai--data) | **52** | Direct career-site software engineering, AI/ML, data analytics, cloud, and cybersecurity openings in Dubai and Abu Dhabi. |
+| [UAE (Dubai & Abu Dhabi) — Software, AI & Data](#uae-dubai--abu-dhabi--software-ai--data) | **55** | Direct career-site software engineering, AI/ML, data analytics, cloud, and cybersecurity openings in Dubai and Abu Dhabi. |
 | [UAE (Dubai & Abu Dhabi) — Finance, Audit & Consulting](#uae-dubai--abu-dhabi--finance-audit--consulting) | **55** | Banking, corporate finance, FP&A, audit, accounting, legal, and strategy consulting roles in DIFC, ADGM, and across the UAE. |
 | [UAE (Dubai & Abu Dhabi) — Product, Engineering & Corporate](#uae-dubai--abu-dhabi--product-engineering--corporate) | **50** | Product management, design, marketing, operations, supply chain, and core engineering roles across the UAE. |
 | [Saudi Arabia (Riyadh, Jeddah & NEOM)](#saudi-arabia-riyadh-jeddah--neom) | **55** | Verified engineering, tech, finance, consulting, infrastructure, and Vision 2030 corporate roles across Saudi Arabia. |
-| [Qatar, Bahrain, Oman & Kuwait (Wider GCC)](#qatar-bahrain-oman--kuwait-wider-gcc) | **32** | Direct employer career-site openings across Doha, Manama, Muscat, and Kuwait City. |
+| [Qatar, Bahrain, Oman & Kuwait (Wider GCC)](#qatar-bahrain-oman--kuwait-wider-gcc) | **45** | Direct employer career-site openings across Doha, Manama, Muscat, and Kuwait City. |
 
 ---
 
@@ -80,58 +80,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **SRIT Group** | Data Engineer – Insurance | Abu Dhabi, UAE | Visa · AED 18,000–28,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/data-engineer-insurance-srit-group-abu-dhabi-w8-3735077) |
+| **YPAI** | Full-Stack Software Engineer: AI Training Contributor | Remote, UAE | Remote · Visa · $62–$114/hr | Dec 27 | [Apply →](https://tivrin.com/jobs/full-stack-software-engineer-ai-training-contributor-ypai-remote-w11-2494966) |
+| **Tushar Moolchandani** | Remote work for Arabic speakers | Remote, UAE | Remote · Visa · $10/hr | Dec 26 | [Apply →](https://tivrin.com/jobs/remote-work-for-arabic-speakers-tushar-moolchandani-remote-w4-2943440) |
+| **Intelligent Business Technologies** | Senior Infrastructure Manager - Network & Connectivity | Abu Dhabi, UAE | Visa · AED 25k–30k/yr · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-infrastructure-manager-network-and-connectivity-intelligent-business-technologies-abu-dha-w5-2128612) |
+| **General & Mixed Jobs – UAE** | Engineering Jobs in Abu Dhabi job in Dubai with a salary of AED 12,999 –… | Remote, UAE | Remote · AED 13,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/engineering-jobs-in-abu-dhabi-job-in-dubai-with-a-salary-of-aed-12-999-10-000-part-time-at-gener-w6-2758239) |
+| **KUL Talent** | People & Development Manager | Abu Dhabi, UAE | Visa · AED 15,000–23,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/people-and-development-manager-kul-talent-abu-dhabi-w6-3148020) |
+| **3i Infotech** | PL/SQL Developer | Abu Dhabi, UAE | Visa · AED 8,000–14,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/pl-sql-developer-3i-infotech-abu-dhabi-w11-2650387) |
 | **PropertySuite** | Property Manager Units, snagging and defects | Dubai, UAE | Visa · AED 7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/property-manager-units-snagging-and-defects-propertysuite-dubai-w4-500345) |
+| **Landmark Auto Spare Parts** | In-house SAP Support Specialist | Dubai, UAE | Visa · AED 4,000–8,000/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/in-house-sap-support-specialist-landmark-auto-spare-parts-dubai-w1-3244057) |
+| **Applydubai** | IT Specialist Dammam | Dubai, UAE | Visa · SAR 8,000–12,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/it-specialist-dammam-applydubaijob-com-dammam-w4-2963100) |
 | **Eagle** | Planning Engineer | Dubai, UAE | Visa · AED 10,000–15,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/planning-engineer-eagle-dubai-w8-3735153) |
 | **Royal Touch Innovative Solution** | Software Engineer (Java) | Dubai, Sharjah, UAE | Visa · AED 10,000–15,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/software-engineer-java-royal-touch-innovative-solution-dubai-w8-3735205) |
 | **Employer not named (GCC Recruitments UAE)** | Salesforce Administrator / Developer | Dubai, UAE | Visa · AED 5,000–10,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/salesforce-administrator-developer-employer-not-named-gcc-recruitments-uae-dubai-w8-3735207) |
-| **3i Infotech** | ETL Developer (Informatica) | Abu Dhabi, UAE | Visa · AED 10,000–15,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/etl-developer-informatica-3i-infotech-abu-dhabi-w8-3735300) |
+| **Applydubai** | Loyalty Data Analyst | Dubai, UAE | Visa · SAR 18,000–25,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/loyalty-data-analyst-applydubaijob-com-riyadh-w4-2963702) |
+| **Applydubai** | Sales Data Analyst | Dubai, UAE | Visa · SAR 4,000–7,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/sales-data-analyst-applydubaijob-com-riyadh-w4-2963709) |
 | **YPAI** | Frontend Engineer: AI Training Contributor | Remote, UAE | Remote · Visa · $62–$114/hr | Dec 20 | [Apply →](https://tivrin.com/jobs/frontend-engineer-ai-training-contributor-ypai-remote-w11-2173755) |
+| **Cinergie Digital** | Senior Tableau and SQL Engineer in Dubai, AED 10,000-13,000 per Month | Dubai, UAE | Visa · AED 10,000–13,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/senior-tableau-and-sql-engineer-in-dubai-aed-10-000-13-000-per-month-cinergie-digital-dubai-w6-3188857) |
+| **Cinergie Digital** | Senior Business Analyst (Airline Operations) | Dubai, UAE | Visa · AED 18,000–28,000/mo · Tax-free | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-business-analyst-airline-operations-cinergie-digital-dubai-w8-3451314) |
+| **Al Fardan Exchange** | Frontend Developer job in Sharjah with a salary of AED 8,000 – 18,000 at… | Sharjah, UAE | Visa · AED 8,000–18,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/frontend-developer-job-in-sharjah-with-a-salary-of-aed-8-000-18-000-at-al-fardan-exchange-sha5r-w6-2812701) |
 | **Ebara Elliott Energy** | Senior Application Engineer (Turbomachinery) | Remote, UAE | Remote · Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-application-engineer-turbomachinery-ebara-elliott-energy-remote-w2-2573590) |
-| **Kognitiv Academy** | AI Developer | Remote, UAE | Remote · Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/ai-developer-kognitiv-academy-remote-w2-2549650) |
+| **Kamayi** | Senior Infrastructure Engineer (Wintel, Messaging & Cloud Ops) | Dubai, UAE | Hybrid · Visa · AED 11,000–14,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-infrastructure-engineer-wintel-messaging-and-cloud-ops-kamayi-dubai-w3-3929614) |
+| **Kamayi** | Senior Angular Frontend Developer | Dubai, UAE | Visa · AED 10,000–13,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-angular-frontend-developer-kamayi-dubai-w3-3929598) |
+| **Kamayi** | Software Engineer - Full Stack Java & React | Dubai, UAE | Visa · AED 7,000–10,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/software-engineer-full-stack-java-and-react-kamayi-dubai-w3-3929569) |
+| **BlueRidge IT FZE** | Mobile App Developer Dubai Silicon Oasis, AED 8,000-10,000 a Month,… | Dubai Silicon Oasis, Dubai, UAE | Visa · AED 8,000–10,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/mobile-app-developer-dubai-silicon-oasis-aed-8-000-10-000-a-month-blueridge-it-blueridge-it-fze-w6-3189196) |
 | **BAB Alomda Information Technology L.l.c S.o.c** | Frontend Web Developer / Backend Developer | Dubai, UAE | Visa · AED 10,000–18,000/mo · Tax-free | Dec 20 | [Apply →](https://tivrin.com/jobs/frontend-web-developer-backend-developer-bab-alomda-information-technology-l-l-c-s-o-c-dubai-w8-3275506) |
 | **AE Studio** | Forward Deployed Engineer - Curveglass | Remote, UAE | Remote · Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/forward-deployed-engineer-curveglass-ae-studio-remote-w11-2455840) |
 | **Kognitiv Academy** | Blockchain Developer | Remote, UAE | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/blockchain-developer-kognitiv-academy-remote-w2-2549911) |
+| **Space42** | Director - Product Development | Abu Dhabi, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/director-product-development-space42-abu-dhabi-2980733) |
+| **EDGE Group** | Senior Product Engineer | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-product-engineer-edge-group-united-arab-emirates-2825647) |
+| **Check Point Software Technologies** | Security Engineer | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/security-engineer-check-point-software-technologies-dubai-2834941) |
 | **BlackStone eIT** | Enterprise Architect | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/enterprise-architect-blackstone-eit-remote-w2-3070867) |
-| **BlackStone eIT** | Data Architect | Remote, UAE | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/data-architect-blackstone-eit-remote-w2-3069381) |
-| **Mindrift** | Health Lab Report Documents - Freelance AI Data Contributor | Remote, UAE | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/health-lab-report-documents-freelance-ai-data-contributor-mindrift-dubai-w4-2608527) |
+| **General & Mixed Jobs – UAE** | Change Business Analyst job in Dubai with a salary up to AED 23,000,… | Dubai, UAE | AED 23,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/change-business-analyst-job-in-dubai-with-a-salary-up-to-aed-23-000-part-time-at-general-and-mix-w6-2816437) |
 | **Splash Software L.L.C** | Senior Front-End Engineer (Next.js 16+) | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-front-end-engineer-next-js-16-splash-software-l-l-c-remote-w2-2576289) |
+| **Etihad Airways** | Planning Engineer | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/planning-engineer-etihad-airways-abu-dhabi-w6-3138194) |
 | **Wood** | Principal Rotating Engineer | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/principal-rotating-engineer-wood-abu-dhabi-2811260) |
 | **Wood** | Engineering Manager | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/engineering-manager-wood-abu-dhabi-2811259) |
-| **G42** | Data Engineer | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-g42-abu-dhabi-2817390) |
-| **ADIB** | Engineer - Data Platforms (Outsource) | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/engineer-data-platforms-outsource-adib-united-arab-emirates-2815073) |
-| **Mindrift** | Medical Lab Report Holder - Freelance AI Data Contributor | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/medical-lab-report-holder-freelance-ai-data-contributor-mindrift-dubai-w4-2608611) |
-| **Accumed** | Data Architect | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/data-architect-accumed-remote-w2-2576551) |
-| **Raw Ventures** | Senior Data Scientist — Energy (Oil & Gas) | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-energy-oil-and-gas-raw-ventures-remote-w2-2547247) |
+| **JK Technohub** | Full Stack Developer | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/full-stack-developer-jk-technohub-dubai-w2-3432375) |
+| **IBM** | SAP Functional Solution Architect | Abu Dhabi, UAE | Hybrid · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/sap-functional-solution-architect-ibm-abu-dhabi-w2-3598817) |
+| **Hyper Tech Gaming Technology** | Hyper Tech Gaming Technology UAE Job Vacancies for Expats | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/hyper-tech-gaming-technology-uae-job-vacancies-for-expats-hyper-tech-gaming-technology-dubai-w6-2759820) |
+| **Ceenex Global** | Service Reporting & Configuration Analyst | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/service-reporting-and-configuration-analyst-ceenex-global-dubai-w5-2128121) |
+| **Ghobash Group** | Offensive Security & Cyber Technology Lead | Dubai, UAE | Hybrid · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/offensive-security-and-cyber-technology-lead-ghobash-group-dubai-w4-3108969) |
+| **Paramount Computer Systems** | Senior Information Security Consultant – Governance, Risk & Compliance (GRC) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-information-security-consultant-governance-risk-and-compliance-grc-paramount-computer-sys-w4-2990138) |
+| **Raw Ventures** | Data & BI Engineer — Commodity Markets Analytics (CTRM Platform) | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/data-and-bi-engineer-commodity-markets-analytics-ctrm-platform-raw-ventures-remote-w2-2547238) |
+| **AECOM** | Senior Engineer - Sustainability | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-engineer-sustainability-aecom-abu-dhabi-w3-4149639) |
 | **Linnk Group** | System Architect | Dubai, UAE | Hybrid · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/system-architect-linnk-group-dubai-w5-226692) |
-| **Michael Page Singapore** | Odoo Business Analyst | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/odoo-business-analyst-michael-page-indonesia-and-uae-dubai-w5-1129847) |
-| **Michael Page Singapore** | CTO Interim (6 month FTC) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/cto-interim-6-month-ftc-michael-page-indonesia-and-uae-dubai-w5-1129849) |
-| **Michael Page Singapore** | Director of Global Enterprise Architecture & AI | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/head-of-cloud-data-and-ai-architecture-michael-page-indonesia-and-uae-dubai-w5-1129850) |
-| **PropertySuite** | AI Talent (Open Profile) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-talent-open-profile-propertysuite-dubai-w4-500339) |
-| **PropertySuite** | AI Developer Platform: Owner Portal, AgentSuite, PartnerSuite, TenantSuite… | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-developer-platform-owner-portal-agentsuite-partner-portal-tenantsuite-and-admin-propertysuite-w4-500347) |
-| **Employer not named (GCC Recruitments UAE)** | Front End Developer | Dubai, UAE | Hybrid · Visa · AED 12,000–18,000/mo · Tax-free | Dec 18 | [Apply →](https://tivrin.com/jobs/front-end-developer-employer-not-named-gcc-recruitments-uae-dubai-w8-3735778) |
-| **AECOM Middle East** | Assistant Resident Engineer - Wet Utilities | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/assistant-resident-engineer-wet-utilities-aecom-middle-east-dubai-w2-3098695) |
-| **Roads and Transport Authority** | Manager- Enterprise Architecture | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/manager-enterprise-architecture-roads-and-transport-authority-dubai-w9-2844748) |
-| **Ehjd** | VP, AI Value Delivery Owner - CRM | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/vp-ai-value-delivery-owner-crm-ehjd-abu-dhabi-2492990) |
-| **AECOM Middle East** | Materials Inspector - Infrastructure and Utilities | Abu Dhabi, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/materials-inspector-infrastructure-and-utilities-aecom-middle-east-abu-dhabi-w2-3098687) |
-| **Comfi AI** | Senior Web Designer | Remote, UAE | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-web-designer-comfi-ai-dubai-w4-2389557) |
-| **Skills Hub Recruitment Solutions** | 2D & 3D Web and App Developer (Project Base) | Remote, UAE | Remote · Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/2d-and-3d-web-and-app-developer-project-base-skills-hub-recruitment-solutions-remote-w2-2577458) |
-| **Marriott International** | Engineering Supervisor | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/engineering-supervisor-marriott-international-dubai-2532167) |
-| **G42** | Senior Technical Architect | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-technical-architect-g42-abu-dhabi-2490414) |
-| **ADIB** | Technical Architect | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/technical-architect-adib-united-arab-emirates-2590656) |
-| **Linxon India Engineering** | Mechancial Engineer | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/mechancial-engineer-atkinsrealis-dubai-w0-3034703) |
-| **Unison Group** | AI Software Engineer | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/ai-software-engineer-unison-group-abu-dhabi-w4-2608343) |
-| **Unison Group** | Senior Full Stack Engineer | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-full-stack-engineer-unison-group-abu-dhabi-w4-2608346) |
-| **Ecolab** | Engineering Intern | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/engineering-intern-ecolab-dubai-w5-1572821) |
-| **BlackStone eIT** | Senior Data Scientist | Abu Dhabi, UAE | Hybrid · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-blackstone-eit-abu-dhabi-w4-2603970) |
-| **Techcarrot** | Data Scientist | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/data-scientist-techcarrot-dubai-w3-3013206) |
-| **Parsons** | Project Controls Director - Infrastructure Projects | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/project-controls-director-infrastructure-projects-parsons-abu-dhabi-w2-3098720) |
-| **EDGE Group** | Engineer I - Design (Composites) | Abu Dhabi, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/engineer-i-design-composites-edge-group-united-arab-emirates-2441562) |
-| **EDGE Group** | Senior Engineer - Propulsion System | Abu Dhabi, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-engineer-propulsion-system-edge-group-united-arab-emirates-2441560) |
-| **EDGE Group** | Test and Validation Engineer I | UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/test-and-validation-engineer-i-edge-group-united-arab-emirates-2441490) |
-| **Brainlake Agency** | Healthcare Data & AI Lead | Dubai, Abu Dhabi, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/healthcare-data-and-ai-lead-brainlake-agency-dubai-w4-2608838) |
-| **Parsons** | Marine and Coastal Engineer - Ports and Infrastructure | Abu Dhabi, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/marine-and-coastal-engineer-ports-and-infrastructure-parsons-abu-dhabi-w2-3018187) |
-| **Parsons** | Planning Engineer - Infrastructure Projects | Dubai, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/planning-engineer-infrastructure-projects-parsons-dubai-w2-3018238) |
+| **Airswift** | AI Solution Architect | Abu Dhabi, UAE | Hybrid · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-solution-architect-airswift-abu-dhabi-w8-3900857) |
+| **Core42** | Principal Engineer - Forward Deployment | Abu Dhabi, UAE | Hybrid · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/principal-engineer-forward-deployment-core42-abu-dhabi-w8-3900859) |
+| **Open Innovation AI** | Forward Deployed Engineer | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/forward-deployed-engineer-open-innovation-ai-abu-dhabi-w8-3900863) |
+| **Cntxt AI** | Research Engineer | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/research-engineer-cntxt-ai-abu-dhabi-w8-3900866) |
+| **Delphi Consulting** | Data and AI Solution Architect | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/data-and-ai-solution-architect-delphi-consulting-dubai-w8-3906640) |
+| **Bytedance** | GenAI Solution Architect - BytePlus - Turkey Market (Turkish Speaking) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/genai-solution-architect-byteplus-turkey-market-turkish-speaking-bytedance-dubai-w8-3906641) |
+| **Bytedance** | GenAI Solution Architect - BytePlus - South Asia Market | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/genai-solution-architect-byteplus-south-asia-market-bytedance-dubai-w8-3906642) |
+| **Nameless Ventures** | Founding Engineer | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/founding-engineer-nameless-ventures-dubai-w8-3906645) |
+| **Prospark** | 132 kV Protection Engineer | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/132-kv-protection-engineer-prospark-abu-dhabi-w9-360594) |
+| **Prospark** | 33 kV GIS Engineer | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/33-kv-gis-engineer-prospark-abu-dhabi-w9-360604) |
+| **Prospark** | 132 KV GIS Engineer | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/132-kv-gis-engineer-prospark-abu-dhabi-w9-360607) |
 
 <p align="right"><a href="#gulf-uae-dubai-saudi--qatar-jobs-2026">↑ Back to top</a></p>
 
@@ -143,6 +146,10 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **YPAI** | Paralegal or Legal Assistant: AI Training Contributor | Remote, UAE | Remote · Visa · $24–$95/hr | Dec 27 | [Apply →](https://tivrin.com/jobs/paralegal-or-legal-assistant-ai-training-contributor-ypai-remote-w11-2496174) |
+| **PACT Employment Services** | Relationship Executive – Credit Cards | Dubai, UAE | Visa · AED 17,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/relationship-executive-credit-cards-pact-employment-services-dubai-w1-3331236) |
+| **Sky High HR Provision Services** | Accounts Manager | Dubai, UAE | Visa · AED 20,000–25,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/accounts-manager-sky-high-hr-provision-services-dubai-w6-3149336) |
+| **Applydubai** | Junior Accountant | Dubai, UAE | Visa · AED 3,000–4,500/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/junior-accountant-applydubaijob-com-dubai-w4-3101642) |
 | **IT Expert Trade** | Senior Accountant (IT Expert Trade) | Business Bay, Dubai, UAE | Visa · AED 4,000–5,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-accountant-it-expert-trade-it-expert-trade-business-bay-w8-3735037) |
 | **MEPL International** | Junior Admin & Accounts Officer (MEPL International) | Dubai, UAE | Visa · AED 3,500–5,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/junior-admin-and-accounts-officer-mepl-international-mepl-international-dubai-w8-3735065) |
 | **Unibuild Group** | Finance Manager | Dubai, UAE | Visa · AED 18,000–28,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/finance-manager-unibuild-group-dubai-w8-3735071) |
@@ -153,51 +160,47 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Emirates Resources L.L.C** | Accountant (Emirates Resources LLC) | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-emirates-resources-llc-emirates-resources-l-l-c-dubai-w8-3735082) |
 | **Infinix Innovations** | Accountant (Infinix Innovations) | Dubai, UAE | Visa · AED 5,000–7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-infinix-innovations-infinix-innovations-dubai-w8-3735084) |
 | **LEAF Associates Accounting Services L.L.C** | Accountant – Bookkeeping | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-bookkeeping-leaf-associates-accounting-services-l-l-c-dubai-w8-3735085) |
+| **Sky High HR Provision Services** | Senior Accountant | Dubai, UAE | Visa · AED 12,000–15,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-accountant-sky-high-hr-provision-services-dubai-w6-3149337) |
+| **QVIK Laundry** | Junior Accountant | Dubai, UAE | Visa · AED 3,000–4,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/junior-accountant-qvik-laundry-dubai-w11-2650369) |
+| **Enigma Management Consultants (EMC)** | Accountant | Dubai, UAE | Visa · AED 5,000–8,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-enigma-management-consultants-emc-dubai-w11-2650379) |
+| **BUY Bulk Goods Wholesalers CO** | Senior Accountant | Dubai, UAE | Visa · AED 5,000–7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-accountant-buy-bulk-goods-wholesalers-co-dubai-w11-2650385) |
+| **Employer not named (gulfcareerhunt.com)** | General Accountant | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/general-accountant-employer-not-named-gulfcareerhunt-com-dubai-w11-2651495) |
 | **TripleONE** | SD Roller Operator | Dubai, UAE | Visa · AED 2,000–2,300/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/sd-roller-operator-tripleone-dubai-w0-3040022) |
-| **Auxilium Services** | Senior Accountant (Auxilium Services) | Dubai, UAE | Visa · AED 10,000–15,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-accountant-auxilium-services-auxilium-services-dubai-w8-3735130) |
-| **Employer not named (GCC Recruitments UAE)** | Collection Executive (3 Positions) | Dubai, UAE | Visa · AED 5,000–8,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/collection-executive-3-positions-employer-not-named-gcc-recruitments-uae-dubai-w8-3735175) |
-| **Employer not named (GCC Recruitments UAE)** | Chartered Accountant (CA) | Dubai, UAE | Visa · AED 15,000–22,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/chartered-accountant-ca-employer-not-named-gcc-recruitments-uae-dubai-w8-3735191) |
-| **Skylife Holidays L.L.C.** | Accountant (Skylife Holidays L.L.C.) | Dubai, UAE | Visa · AED 5,000–8,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/accountant-skylife-holidays-l-l-c-skylife-holidays-l-l-c-dubai-w8-3735194) |
-| **V Elements Group** | Accountant (V Elements Group) | Dubai, UAE | Visa · AED 5,000–8,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/accountant-v-elements-group-v-elements-group-dubai-w8-3735195) |
-| **Kaizen Business Consultants** | Accountant – ACCA / CA Inter | Dubai, UAE | Visa · AED 6,000–10,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/accountant-acca-ca-inter-kaizen-business-consultants-dubai-w8-3735196) |
-| **Top Quality Ready Mix Concrete** | Accountant (Top Quality Ready Mix Concrete LLC) | Dubai, UAE | Visa · AED 6,000–9,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/accountant-top-quality-ready-mix-concrete-llc-top-quality-ready-mix-concrete-dubai-w8-3735197) |
-| **Affordables Fashion** | Accountant (Affordables Fashion LLC) | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/accountant-affordables-fashion-llc-affordables-fashion-dubai-w8-3735198) |
-| **Ecotech FZC** | Assistant Accountant (Ecotech FZC) | Dubai, UAE | Visa · AED 3,500–5,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/assistant-accountant-ecotech-fzc-ecotech-fzc-dubai-w8-3735199) |
-| **Cardiff General Transport** | Junior Accountant / General Accountant (Cardiff General Transport) | Abu Dhabi, UAE | Visa · AED 3,500–7,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/junior-accountant-general-accountant-cardiff-general-transport-cardiff-general-transport-abu-dha-w8-3735202) |
 | **KinFitz and Co** | Director Of Investment and Strategy | Dubai, UAE | Visa · AED 240k–300k/yr · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/director-of-investment-and-strategy-kinfitz-and-co-dubai-w9-2705134) |
-| **Zurich Insurance** | Head of Treaty Underwriting | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/head-of-treaty-underwriting-zurich-insurance-dubai-2818469) |
-| **right advisors** | Junior Accountant (Right Advisors) | Dubai, UAE | AED 4,000–6,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/junior-accountant-right-advisors-right-advisors-dubai-w8-3735162) |
-| **Mashreq Careers** | Senior Personal Banker - Loan DST | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-personal-banker-loan-dst-mashreq-careers-united-arab-emirates-2818946) |
-| **Ehjd** | Specialist, FXMM Confirmations | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/specialist-fxmm-confirmations-ehjd-abu-dhabi-2818191) |
-| **Ehjd** | Specialist, Capital Market Operations | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/specialist-capital-market-operations-ehjd-abu-dhabi-2818190) |
-| **Ehjd** | Specialist, Derivatives | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/specialist-derivatives-ehjd-abu-dhabi-2818189) |
-| **Hilton** | Sr RTR Specialist (General Accountant) | Ras Al Khaimah, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-rtr-specialist-general-accountant-hilton-ras-al-khaimah-2817845) |
-| **Marriott International** | Guest Arrival Expert - Delta Dubai Investment Park | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/guest-arrival-expert-delta-dubai-investment-park-marriott-international-dubai-2816679) |
-| **NAPCO** | COST ACCOUNTANT | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/cost-accountant-napco-dubai-2815880) |
-| **ADIB** | Manager - Financial Planning & Analysis | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/manager-financial-planning-and-analysis-adib-united-arab-emirates-2815074) |
+| **Binance** | Law Enforcement Specialist – UAE | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/law-enforcement-specialist-uae-binance-remote-w5-2081670) |
+| **Revolut** | Deputy Money Laundering Reporting Officer (Crypto) | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/deputy-money-laundering-reporting-officer-crypto-revolut-remote-w5-2082488) |
+| **Binance** | Business Compliance Manager - Payments | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/business-compliance-manager-payments-binance-remote-w5-2081348) |
+| **Danube** | Accountant | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/accountant-danube-dubai-2982444) |
+| **AccorHotel** | Chief Accountant | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/chief-accountant-accorhotel-dubai-2835869) |
+| **Cbd/14.007** | Assistant Manager, Compliance Monitoring and MI | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/assistant-manager-compliance-monitoring-and-mi-cbd-14-007-dubai-2978807) |
+| **ADNOC** | Senior Legal Counsel (Investments) | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-legal-counsel-investments-adnoc-abu-dhabi-2835118) |
+| **NMDC** | JR ETHICS & COMPLIANCE OFFICER | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/jr-ethics-and-compliance-officer-nmdc-abu-dhabi-2831995) |
+| **NMDC** | GREASER / OILER | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/greaser-oiler-nmdc-united-arab-emirates-2831991) |
+| **Cbd/14.007** | Assistant Manager, Security Governance & Compliance (UAE National) | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/assistant-manager-security-governance-and-compliance-uae-national-cbd-14-007-dubai-2824521) |
+| **SBC Tax Consulting** | Senior Associate — Corporate Tax | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-associate-corporate-tax-sbc-tax-consulting-dubai-w6-3060683) |
+| **Bespoke Consulting Solutions** | Market Risk Modeling Expert | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/market-risk-modeling-expert-bespoke-consulting-solutions-abu-dhabi-w5-2013265) |
+| **Amal Chaudhary 248** | Senior Accountant | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-accountant-amal-chaudhary-248-dubai-w2-3570175) |
+| **Emirates** | Safety & Risk Manager | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/safety-and-risk-manager-emirates-dubai-w6-3138203) |
 | **Mashreq Careers** | Relationship Manager - Business Banking.RBG - Rolex Tower - BB.41.Retail… | UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/relationship-manager-business-banking-rbg-rolex-tower-bb-41-retail-banking-group-mashreq-careers-united-arab-emirates-2800635) |
 | **Marriott International** | Finance Associate - Marriott Al Forsan | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/finance-associate-marriott-al-forsan-marriott-international-abu-dhabi-2657512) |
 | **Marriott International** | Finance Supervisor - Marriott Al Forsan | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/finance-supervisor-marriott-al-forsan-marriott-international-abu-dhabi-2657511) |
+| **Marriott International** | Assistant Credit Manager - Marriott Al Forsan | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/assistant-credit-manager-marriott-al-forsan-marriott-international-abu-dhabi-2657509) |
+| **Hilton** | Sr RTR Specialist (General Accountant) | Ras Al Khaimah, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-rtr-specialist-general-accountant-hilton-ras-al-khaimah-2817845) |
+| **Combi Lift** | ​​Accounting & Billing Manager​ (m/f/d) | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/accounting-and-billing-manager-m-f-d-combi-lift-abu-dhabi-w3-4128770) |
+| **NAPCO** | COST ACCOUNTANT | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/cost-accountant-napco-dubai-2815880) |
+| **SBC Tax Consulting** | Manager — Transfer Pricing | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/manager-transfer-pricing-sbc-tax-consulting-dubai-w6-3060682) |
+| **Combi Lift** | ​​QHSE Manager​​ (m/f/d) | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/qhse-manager-m-f-d-combi-lift-abu-dhabi-w3-4128774) |
 | **Newxel** | Middle Project Manager (NXJ-238) | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/middle-project-manager-nxj-238-newxel-dubai-2817127) |
 | **NMC Healthcare** | Specialist - Obstetrics & Gynaecology (Fetal Medicine) | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/specialist-obstetrics-and-gynaecology-fetal-medicine-nmc-healthcare-abu-dhabi-2815098) |
-| **Michael Page Singapore** | Private Banking Vice President | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/private-banking-vice-president-michael-page-indonesia-and-uae-dubai-w5-956359) |
-| **HR Engine** | Finance Specialist/Analyst (Oil & Gas EPC Contractor) | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/finance-specialist-analyst-oil-and-gas-epc-contractor-hr-engine-abu-dhabi-w6-377934) |
-| **HR Engine** | Assistant Property Valuer (UAE National Track to Official Registered Valuer) | Dubai, Sharjah, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/assistant-property-valuer-uae-national-track-to-official-registered-valuer-hr-engine-dubai-w6-377940) |
+| **A&O Shearman A&O Shearman** | Global Financial Markets Associate (NQ - 3 PQE) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/global-financial-markets-associate-nq-3-pqe-aando-shearman-aando-shearman-dubai-w2-3366113) |
+| **A&O Shearman A&O Shearman** | Project Finance Senior Associate | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/project-finance-senior-associate-aando-shearman-aando-shearman-dubai-w2-3366144) |
+| **A&O Shearman A&O Shearman** | Legal consultant (interim) – 4-10yrs PQE - Banking & Finance - UAE | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/legal-consultant-interim-4-10yrs-pqe-banking-and-finance-uae-aando-shearman-aando-shearman-dubai-w2-3366209) |
+| **Michael Page Singapore** | GL Accountant | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/gl-accountant-michael-page-indonesia-and-uae-dubai-w5-1129846) |
 | **Linnk Group** | AI Transformation – Program manager | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-transformation-program-manager-linnk-group-dubai-w5-226696) |
+| **myAlfred** | AI Transformation Specialist | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-transformation-specialist-myalfred-dubai-w8-3906638) |
 | **Ecolab** | Industrial Technical Consultant | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/industrial-technical-consultant-ecolab-dubai-w5-766397) |
-| **HR Engine** | Contract Specialist | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/contract-specialist-hr-engine-abu-dhabi-w6-377936) |
-| **Halliburton** | Suriname - Paramaribo: Service Specialist III - Completion Tools | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/suriname-paramaribo-service-specialist-iii-completion-tools-halliburton-dubai-w5-1647018) |
-| **Tether Operations** | Expansion Strategy Manager (100% REMOTE) | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/expansion-strategy-manager-100-remote-tether-operations-remote-w2-2979887) |
-| **Cyber Sentinel Lab** | Mortgage Consultant | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/mortgage-consultant-cyber-sentinel-lab-dubai-w2-3158380) |
-| **jobs.citi.com** | Corporate Banking Analyst - C11 - DUBAI | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/corporate-banking-analyst-c11-dubai-jobs-citi-com-dubai-w9-2763703) |
-| **Mashreq Careers** | Relationship Officer, Muraqabat branch - Business Banking | UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/relationship-officer-muraqabat-branch-business-banking-mashreq-careers-united-arab-emirates-2494104) |
-| **AECOM Middle East** | Project Director - Villas and Infrastructure Development | Abu Dhabi, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/project-director-villas-and-infrastructure-development-aecom-middle-east-abu-dhabi-w2-3098691) |
-| **Cyber Sentinel Lab** | Project Coordinator | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/project-coordinator-cyber-sentinel-lab-dubai-w2-3158379) |
-| **Palazzo Versace Dubai** | Legal Manager | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/legal-manager-palazzo-versace-dubai-dubai-2510396) |
-| **AECOM Middle East** | Senior Advisor - Safety, Health and Environment | Abu Dhabi, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-advisor-safety-health-and-environment-aecom-middle-east-abu-dhabi-w2-3098692) |
-| **Hilton** | Finance Intern / Trainee | UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/finance-intern-trainee-hilton-united-arab-emirates-2492518) |
-| **Luxarabia Real Estate L.L.C.** | Investment Consultant (European) | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/investment-consultant-european-luxarabia-real-estate-l-l-c-dubai-w4-2603953) |
-| **Rak Bank** | Digital PRO | UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/digital-pro-rak-bank-united-arab-emirates-2649125) |
+| **ADNOC Drilling** | Senior Legal Counsel (Commercial & International Operations) | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-legal-counsel-commercial-and-international-operations-adnoc-drilling-abu-dhabi-w6-3021346) |
+| **ADNOC Drilling** | Senior Legal Counsel (AES) | Abu Dhabi, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-legal-counsel-aes-adnoc-drilling-abu-dhabi-w6-3021347) |
 
 <p align="right"><a href="#gulf-uae-dubai-saudi--qatar-jobs-2026">↑ Back to top</a></p>
 
@@ -209,56 +212,56 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Skatch** | Remote Ux Designer - Research‑led Prototyping & Ux | Remote, UAE | Remote · Visa · AED 300k/yr · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/remote-ux-designer-research-led-prototyping-and-ux-skatch-remote-w5-2101455) |
+| **YPAI** | Vehicle Condition Inspector: AI Training Contributor | Remote, UAE | Remote · Visa · $19–$57/hr | Dec 27 | [Apply →](https://tivrin.com/jobs/vehicle-condition-inspector-ai-training-contributor-ypai-remote-w11-2494949) |
+| **Crowne Plaza Dubai Deira** | Engineering Coordinator | Dubai, UAE | Visa · AED 3,500–6,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/engineering-coordinator-crowne-plaza-dubai-deira-dubai-w1-3484537) |
+| **Delicate Software Solutions** | Operations Executive | Dubai, UAE | Visa · AED 3,000–5,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/operations-executive-delicate-software-solutions-dubai-w1-3484538) |
+| **Employer not named (ehss.ae)** | Storekeeper Jobs in Dubai, Abu Dhabi & UAE | Dubai, UAE | Visa · AED 2,500–8,500/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/storekeeper-jobs-in-dubai-abu-dhabi-and-uae-employer-not-named-ehss-ae-dubai-w2-3489059) |
+| **McDermott** | McDermott Careers : Jobs at McDermott UAE | Dubai, UAE | Visa · AED 2,000–25,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/mcdermott-careers-jobs-at-mcdermott-uae-mcdermott-dubai-w2-3489058) |
+| **Belgravia Contracting Company L.L.C** | Construction Helper | Dubai, UAE | Visa · AED 1,200/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/construction-helper-belgravia-contracting-company-l-l-c-dubai-w1-3389012) |
 | **PropertySuite** | AI Performance Marketer Ads, outreach and organic acquisition across all… | Dubai, UAE | Visa · AED 4,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-performance-marketer-ads-outreach-and-organic-acquisition-across-all-suites-propertysuite-dub-w4-500340) |
+| **PropertySuite** | Social Media Manager Shortform, in house | Dubai, UAE | Visa · AED 6,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/social-media-manager-shortform-in-house-propertysuite-dubai-w4-500341) |
+| **PropertySuite** | Real Estate Operations Assistant Client communication and founder relief | Dubai, UAE | Visa · AED 7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/real-estate-operations-assistant-client-communication-and-founder-relief-propertysuite-dubai-w4-500344) |
 | **DuoZouLu** | Merchandise Planner | Dubai, UAE | Visa · AED 10,000–14,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/merchandise-planner-duozoulu-dubai-w8-3735064) |
 | **Skin111** | Inventory Officer / Stock Controller Admin | Dubai, UAE | Visa · AED 5,000–8,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/inventory-officer-stock-controller-admin-skin111-dubai-w8-3735067) |
 | **Lenario Shipping** | Accountant – Shipping & Logistics (Lenorio Shipping LLC) | Dubai, UAE | Visa · AED 5,000–7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-shipping-and-logistics-lenorio-shipping-llc-lenario-shipping-dubai-w8-3735086) |
+| **Exotic Colors** | Supply Chain Manager | Abu Dhabi, UAE | Visa · AED 5,000–7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/supply-chain-manager-exotic-colors-abu-dhabi-w2-3521016) |
+| **Royal Destinations Hospitality Services** | Purchasing Administrator | Abu Dhabi, UAE | Visa · AED 5,500–7,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/purchasing-administrator-royal-destinations-hospitality-services-abu-dhabi-w11-2650370) |
+| **BioMSS UAE (Bio Medical Scientific Services)** | Purchase Officer | Dubai, UAE | Visa · AED 6,000–9,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/purchase-officer-biomss-uae-bio-medical-scientific-services-dubai-w11-2650376) |
 | **Cavend Construction** | Accountant (Cavend Construction) | Dubai, UAE | Visa · AED 4,500–7,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-cavend-construction-cavend-construction-dubai-w8-3735083) |
-| **KUL Talent** | Assistant Operations Manager | Dubai, UAE | Visa · AED 10,000–16,000/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/assistant-operations-manager-kul-talent-dubai-w2-3158385) |
-| **Al Rais Travel** | Digital Marketing Specialist | Dubai, UAE | Visa · AED 6,000–9,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/digital-marketing-specialist-al-rais-travel-dubai-w8-3735171) |
-| **TWSOL** | Manager, Marketing | Dubai, UAE | Visa · AED 12,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/manager-marketing-twsol-dubai-w8-3735211) |
-| **Blits Academy** | Digital Marketing Executive & Videographer | Dubai, UAE | Visa · AED 5,000–10,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/digital-marketing-executive-and-videographer-blits-academy-dubai-w8-3735213) |
-| **Million Homes Real Estate Broker** | Brand Ambassador / Video Presenter | Business Bay, Dubai, UAE | Visa · AED 5,000–10,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/brand-ambassador-video-presenter-million-homes-real-estate-broker-business-bay-w8-3735215) |
-| **Al Saraya Group** | Storekeeper (Al Saraya Group) | Dubai, UAE | Visa · AED 3,500–5,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/storekeeper-al-saraya-group-al-saraya-group-dubai-w8-3735127) |
-| **Strata Global** | Procurement Assistant (Strata Global) | Dubai, UAE | Visa · AED 4,500–6,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/procurement-assistant-strata-global-strata-global-dubai-w8-3735137) |
-| **Maston Fitness** | E-Commerce Executive (Amazon & Noon) | Dubai, UAE | Visa · AED 2,500–3,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/e-commerce-executive-amazon-and-noon-maston-fitness-dubai-w8-3735170) |
-| **Routeco Shipping** | Logistics Documentation Executive (Routeco Shipping LLC) | Dubai, UAE | Visa · AED 3,500–5,500/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/logistics-documentation-executive-routeco-shipping-llc-routeco-shipping-dubai-w8-3735203) |
-| **Oscar Middle East FZCO** | Terminal Manager | Jebel Ali, Dubai, UAE | Visa · AED 5,000–10,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/terminal-manager-oscar-middle-east-fzco-jebel-ali-w8-3735204) |
-| **The Armored Group** | Procurement Specialist | Dubai, UAE | Visa · AED 5,000–10,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/procurement-specialist-the-armored-group-dubai-w8-3735209) |
-| **The Lux Ridge** | Assistant Storekeeper (The Lux Ridge) | Dubai, UAE | Visa · AED 2,800–4,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/assistant-storekeeper-the-lux-ridge-the-lux-ridge-dubai-w8-3735258) |
-| **Peace Homes Development** | Project Manager – Civil (High-Rise Towers) | Dubai, UAE | Visa · AED 22,000–35,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/project-manager-civil-high-rise-towers-peace-homes-development-dubai-w8-3735136) |
-| **Jazal Engineering & Contracting** | Lead HSE Engineer | Dubai, UAE | Visa · AED 12,000–18,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/lead-hse-engineer-jazal-engineering-and-contracting-dubai-w8-3735161) |
-| **Memar Architecture** | Interior Designer | Dubai, UAE | Visa · AED 10,000–15,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/interior-designer-memar-architecture-dubai-w8-3735163) |
-| **Ignite Selection** | Construction Manager – MEP | Dubai, UAE | Visa · AED 25,000–35,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/construction-manager-mep-ignite-selection-dubai-w8-3735174) |
-| **Desert Man Transporting and Contracting LLC (DMTC)** | Civil Engineer – TRANSCO Certified | Abu Dhabi, UAE | Visa · AED 8,000–14,000/mo · Tax-free | Dec 25 | [Apply →](https://tivrin.com/jobs/civil-engineer-transco-certified-desert-man-transporting-and-contracting-llc-dmtc-abu-dhabi-w8-3735177) |
-| **The Lab Holding** | Brand & Content Manager / Growth Specialist | Dubai, UAE | Visa · AED 8,000–15,000/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/brand-and-content-manager-growth-specialist-the-lab-holding-dubai-w8-3735302) |
-| **SPEC Oil & Gas FZCO** | Production Engineer | Jebel Ali, Dubai, UAE | Visa · AED 6,500–9,500/mo · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/production-engineer-spec-oil-and-gas-fzco-jebel-ali-w8-3735288) |
-| **The Authors holiday Homes** | Event Coordinator & Setup Assistant | Abu Dhabi, UAE | Visa · AED 2,000–8,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/event-coordinator-and-setup-assistant-the-authors-holiday-homes-abu-dhabi-w7-2945588) |
-| **IHG Hotels & Resorts** | Cluster Director of Marketing & Communications - InterContinental Hotels… | Dubai, UAE | Visa · $2,000–$8,000/mo | Dec 23 | [Apply →](https://tivrin.com/jobs/cluster-director-of-marketing-and-communications-intercontinental-hotels-group-dubai-festival-ci-w7-2945488) |
+| **Darwish Engineering Emirates L.L.C.** | Technical Manager – High-Rise Luxury Residential Project | Dubai, UAE | Visa · AED 35,000–50,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/technical-manager-high-rise-luxury-residential-project-darwish-engineering-emirates-l-l-c-dubai-w11-2650368) |
+| **Battmobile** | Dispatch Agent | Dubai, UAE | Visa · AED 2,500–4,000/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/dispatch-agent-battmobile-dubai-w1-3244053) |
+| **911motorworks** | Accountant automotive workshop job in Dubai with a salary of AED 2,500 –… | Dubai, UAE | Visa · AED 2,500–3,500/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/accountant-automotive-workshop-job-in-dubai-with-a-salary-of-aed-2-500-3-500-at-911motorworks-sh-w6-2821445) |
+| **Eddietechsolns** | SEO Specialist | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/seo-specialist-eddietechsolns-dubai-w4-3079717) |
+| **Sarwa Digital Wealth (Capital)** | Marketing Associate | Remote, UAE | Remote · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/marketing-associate-sarwa-digital-wealth-capital-remote-w2-2550491) |
+| **PakWheels** | Freelance Content Creator – Automotive Video Specialist | Remote, UAE | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/freelance-content-creator-automotive-video-specialist-pakwheels-dubai-w11-2655908) |
+| **Tabby** | Senior Product Manager | Dubai, UAE | Visa · $18/hr | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-product-manager-tabby-dubai-2835121) |
 | **NMDC Careers** | SR OFFSHORE CONSTRUCTION ENGINEER | Remote, UAE | Remote · Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/sr-offshore-construction-engineer-nmdc-careers-remote-w2-2550050) |
+| **Hilton** | Marketing Executive | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/marketing-executive-hilton-dubai-2981954) |
+| **Canadian University Dubai** | Social Media Specialist | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/social-media-specialist-canadian-university-dubai-dubai-2980815) |
+| **Tamara** | Content & Influencer Senior Specialist | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/content-and-influencer-senior-specialist-tamara-dubai-2979068) |
+| **AccorHotel** | Marketing Coordinator | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/marketing-coordinator-accorhotel-abu-dhabi-2835868) |
+| **AccorHotel** | Marketing Executive | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/marketing-executive-accorhotel-dubai-2835860) |
+| **Savola** | Inventory Accountant- NSP | UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/inventory-accountant-nsp-savola-united-arab-emirates-2980837) |
+| **Dubai World Trade Centre** | Senior Executive - Free Zone Operations (UAEN Talent Pool) | UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-executive-free-zone-operations-uaen-talent-pool-dubai-world-trade-centre-united-arab-emirates-2980254) |
+| **Majid Al Futtaim** | Associate - Facilities Management | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/associate-facilities-management-majid-al-futtaim-dubai-2980214) |
+| **Naffco** | Operations Engineer | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/operations-engineer-naffco-dubai-2978211) |
+| **Dhl Group** | Senior Operations Coordinator | Abu Dhabi, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-operations-coordinator-dhl-group-abu-dhabi-2977637) |
+| **Dhl Group** | Air Freight Import Specialist Dubai | Dubai, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/air-freight-import-specialist-dubai-dhl-group-dubai-2977636) |
+| **AccorHotel** | Assistant Recreations Manager - Gym, Pool and Kids Club | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/assistant-recreations-manager-gym-pool-and-kids-club-accorhotel-dubai-2835872) |
+| **Apparel** | Executive - Logistics | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/executive-logistics-apparel-dubai-2832530) |
+| **Wynn Al Marjan Island** | Coordinator - Information Technology | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/coordinator-information-technology-wynn-al-marjan-island-united-arab-emirates-2831944) |
+| **Emarat** | Senior Manager - Operations JAT | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-manager-operations-jat-emarat-united-arab-emirates-2831626) |
+| **NMC Healthcare** | Patient Admin Executive | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/patient-admin-executive-nmc-healthcare-abu-dhabi-2826955) |
+| **Milaha** | Equipment Control Assistant- EQC (UAE) | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/equipment-control-assistant-eqc-uae-milaha-united-arab-emirates-2826559) |
+| **NMDC** | QA/QC DIRECTOR | Abu Dhabi, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/qa-qc-director-nmdc-abu-dhabi-2982418) |
+| **Wynn Al Marjan Island** | Technician - Mechanical | UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/technician-mechanical-wynn-al-marjan-island-united-arab-emirates-2982404) |
+| **AWR** | Vehicle Yard Marshall | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/vehicle-yard-marshall-awr-dubai-2832052) |
+| **EKFC** | Production Planning Assistant | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/production-planning-assistant-ekfc-dubai-2831740) |
+| **NMDC** | TECHNICAL SUPERINTENDENT | Abu Dhabi, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/technical-superintendent-nmdc-abu-dhabi-2982417) |
+| **Wood** | Senior Project Engineer – Instrumentation | Sharjah, UAE | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-project-engineer-instrumentation-wood-sharjah-2980934) |
 | **We Are Social** | Multimedia Designer | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/multimedia-designer-we-are-social-remote-w2-3071257) |
-| **GE Vernova** | MEA East Sub-Region Service Leader (Gulf & Pakistan) | Remote, UAE | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/mea-east-sub-region-service-leader-gulf-and-pakistan-ge-vernova-remote-w2-3068239) |
-| **Doehle Centro Recruitment Services** | Engine Service Supervisor | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/engine-service-supervisor-doehle-centro-recruitment-services-remote-w2-2576320) |
-| **Cipla** | Manufacturing Operator Trainee | Un, UAE | $20/hr | Dec 23 | [Apply →](https://tivrin.com/jobs/manufacturing-operator-trainee-cipla-united-arab-emirates-2436923) |
-| **UKF Administrative** | PhD Holders in Public Relations - حملة الدكتوراه في العلاقات العامة | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/phd-holders-in-public-relations-ukf-administrative-united-arab-emirates-2815951) |
-| **UKF Administrative** | PhD Holders in Media and Communication - حملة الدكتوراه في الإعلام والاتصال | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/phd-holders-in-media-and-communication-ukf-administrative-united-arab-emirates-2815948) |
-| **Al Tayer Group** | Marketing Coordinator - Lifestyle | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/marketing-coordinator-lifestyle-al-tayer-group-dubai-2815080) |
-| **Hilton** | Groups, Conferences and Events Coordinator - Waldorf Astoria Ras Al Khaimah | Ras Al Khaimah, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/groups-conferences-and-events-coordinator-waldorf-astoria-ras-al-khaimah-hilton-ras-al-khaimah-2814303) |
-| **Hilton** | Groups, Conferences, and Events Manager - Waldorf Astoria Ras Al Khaimah | Ras Al Khaimah, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/groups-conferences-and-events-manager-waldorf-astoria-ras-al-khaimah-hilton-ras-al-khaimah-2814302) |
-| **Al Ghurair** | Manager - Technical | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/manager-technical-al-ghurair-dubai-2818645) |
-| **Apparel** | Team Coordinator | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/team-coordinator-apparel-dubai-2815773) |
-| **Airtel Africa** | Category Manager – Data Center Procurement Lead | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/category-manager-data-center-procurement-lead-airtel-africa-united-arab-emirates-2815103) |
-| **Alstom** | Engineer (UAE National) | Dubai, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/engineer-uae-national-alstom-dubai-2819523) |
-| **Al Ghurair** | Sheetfed Printer | UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/sheetfed-printer-al-ghurair-united-arab-emirates-2818640) |
-| **AD Ports Group** | Supervisor - Maintenance | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/supervisor-maintenance-ad-ports-group-abu-dhabi-2815866) |
-| **Wood** | Senior Site MEP Engineer | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-site-mep-engineer-wood-abu-dhabi-2818992) |
-| **Bechtel** | Associate Director - Digital Delivery | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-director-digital-delivery-bechtel-abu-dhabi-2818354) |
-| **NMDC** | QUANTITY SURVEYOR | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/quantity-surveyor-nmdc-abu-dhabi-2815923) |
-| **Cico IT Solution** | UX Architect | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/ux-architect-cico-it-solution-remote-w2-2549001) |
-| **Column** | Growth (Russian speaking) | Remote, UAE | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/growth-russian-speaking-column-dubai-2382990) |
-| **HR Engine** | 3D Product Designer (Technical Furniture Fabrication, Laser Cutting & Bending) | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/3d-product-designer-technical-furniture-fabrication-laser-cutting-and-bending-hr-engine-dubai-w6-377938) |
-| **IKEA** | Graphic Communication Leader \| Retail \| IKEA Jebel Ali | Dubai, UAE | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/graphic-communication-leader-retail-ikea-jebel-ali-ikea-dubai-w8-3714402) |
-| **Halliburton** | Company C&P Support | Dubai, UAE | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/company-c-and-p-support-halliburton-dubai-w5-1646889) |
+| **Moonmains** | Couture Embroidery & Textile Designer | Ajman, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/couture-embroidery-and-textile-designer-moonmains-ajman-w5-2128609) |
 
 <p align="right"><a href="#gulf-uae-dubai-saudi--qatar-jobs-2026">↑ Back to top</a></p>
 
@@ -270,61 +273,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **DC People** | Senior Architect | Riyadh, KSA | Visa · SAR 312k–480k/yr · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-architect-dc-people-riyadh-w2-3019444) |
-| **DC People** | Project Controls Manager | Riyadh, KSA | Visa · SAR 360k–504k/yr · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/project-controls-manager-dc-people-riyadh-w2-3019445) |
-| **Applied Intuition** | Job Posting Template | Riyadh, KSA | Visa · SAR 120k–420k/yr · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/job-posting-template-applied-intuition-riyadh-2438217) |
-| **Applied Intuition** | Founding Mechanical Engineer - Middle East | Riyadh, KSA | Visa · SAR 219k–700k/yr · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/founding-mechanical-engineer-middle-east-applied-intuition-riyadh-2438212) |
+| **Employer not named (ksalist.com)** | Senior Auditor | Riyadh, KSA | Visa · SAR 10,000–15,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-auditor-employer-not-named-ksalist-com-riyadh-w1-3311533) |
+| **Employer not named (ksalist.com)** | Chief Financial Officer | Riyadh, KSA | Visa · SAR 30k–45k/yr · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/chief-financial-officer-employer-not-named-ksalist-com-riyadh-w1-3311534) |
+| **Saudi Recruit** | Senior Internal Auditor | Riyadh, KSA | Visa · SAR 10,000–15,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-internal-auditor-saudi-recruit-riyadh-w6-3154516) |
+| **Employer not named (ksalist.com)** | Accountant | Riyadh, KSA | Visa · SAR 2,200/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-employer-not-named-ksalist-com-riyadh-w1-3166818) |
+| **AIM Industrial Solutions** | Expediter Cum Coordinator | Jubail, KSA | Visa · SAR 2,500–5,000/mo · Tax-free | Dec 28 | [Apply →](https://tivrin.com/jobs/expediter-cum-coordinator-aim-industrial-solutions-jubail-w1-3165557) |
+| **DXC Technology** | SAP SRM Consultant | Riyadh, KSA | Visa · $1–$1M/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/sap-srm-consultant-dxc-technology-riyadh-w4-3065814) |
+| **NAPCO National** | Accountant | Jeddah, KSA | Visa · SAR 6,000–9,500/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/accountant-napco-national-jeddah-w1-3168962) |
+| **DXC Technology** | SAP FICO Lead | Riyadh, KSA | Visa · $1–$1M/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/sap-fico-lead-dxc-technology-riyadh-w4-3065815) |
+| **Training Company** | HSE Trainer | Riyadh, KSA | Visa · SAR 4,000–5,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/hse-trainer-training-company-riyadh-w1-3167367) |
+| **Srooj Al-Khair Logistics Services** | Logistics Coordinator | Riyadh, KSA | Visa · SAR 5,000/mo · Tax-free | Dec 27 | [Apply →](https://tivrin.com/jobs/logistics-coordinator-srooj-al-khair-logistics-services-riyadh-w1-3168398) |
+| **DXC Technology** | SAP Procurement & Sourcing Lead (MM) | Riyadh, KSA | Visa · $1–$1M/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/sap-procurement-and-sourcing-lead-mm-dxc-technology-riyadh-w4-3065821) |
+| **Rafed Leyton Contracting Co.** | Architect | Riyadh, KSA | Visa · SAR 3,000–5,000/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/architect-rafed-leyton-contracting-co-riyadh-w1-3173663) |
 | **FTI Consulting** | Bid & Portal Specialist | Riyadh, KSA | SAR 243.5k/yr · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/bid-and-portal-specialist-fti-consulting-riyadh-2485064) |
 | **FTI Consulting** | Bid & Portal Specialist (Fixed Term) | Riyadh, KSA | SAR 243.5k/yr · Tax-free | Dec 24 | [Apply →](https://tivrin.com/jobs/bid-and-portal-specialist-fixed-term-fti-consulting-united-arab-emirates-2485041) |
-| **Müller`s Solutions** | SAP Developer - Cloud Project (8 Month) | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/sap-developer-cloud-project-8-month-m-ller-s-solutions-remote-w2-656530) |
-| **Assystem** | P6 EPPM Developer | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/p6-eppm-developer-assystem-remote-w2-2548507) |
-| **Assystem** | Integration Specialist | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/integration-specialist-assystem-remote-w2-2548521) |
-| **Duncan & Ross** | INFRASTRUCTURE BIM MODLER -WET DRY UTILITIES | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/infrastructure-bim-modler-wet-dry-utilities-duncan-and-ross-remote-w2-2576309) |
+| **ESEC Experience site** | Fire Alarm Technical Engineer | Riyadh, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/fire-alarm-technical-engineer-esec-experience-site-saudi-arabia-2980389) |
+| **Fa Epod Saasfaprod1** | Lead Specialist, Engineering and Extract, Transform, Load Enterprise | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-specialist-engineering-and-extract-transform-load-enterprise-fa-epod-saasfaprod1-saudi-arabia-2830991) |
+| **Fa Epod Saasfaprod1** | Senior Analyst, Full Potential | Riyadh, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-analyst-full-potential-fa-epod-saasfaprod1-saudi-arabia-2980748) |
+| **Nahdi** | Security & Risk Management Manager (2023899) | Jeddah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/security-and-risk-management-manager-2023899-nahdi-jeddah-2826953) |
+| **Fa Epod Saasfaprod1** | Manager, Digitalization | Ţurayf, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/manager-digitalization-fa-epod-saasfaprod1-saudi-arabia-2980747) |
+| **Check Point Software Technologies** | Professional Services Consultant | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/professional-services-consultant-check-point-software-technologies-riyadh-2834942) |
+| **Hayat Healthcare** | RBW Laboratory Specialist | KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/rbw-laboratory-specialist-hayat-healthcare-saudi-arabia-2980876) |
+| **TechnipFMC** | Tool Management & Operational Excellence Intern | Dhahran, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/tool-management-and-operational-excellence-intern-technipfmc-dhahran-2980322) |
+| **Lucid Motors** | Sr. Global Supply Manager, Chassis/PWT/Electronics | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-global-supply-manager-chassis-pwt-electronics-lucid-motors-king-abdullah-economic-city-2979918) |
+| **Lucid Motors** | Purchasing Associate | King Abdullah Economic City, KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/purchasing-associate-lucid-motors-king-abdullah-economic-city-2979914) |
+| **Tipico** | Shopmitarbeiter auf Minijob-Basis - gerne Quereinsteiger (m/w/d) | KSA | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/shopmitarbeiter-auf-minijob-basis-gerne-quereinsteiger-m-w-d-tipico-saudi-arabia-2977476) |
+| **Apparel** | Manager - Logistics (Riyadh, KSA) | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/manager-logistics-riyadh-ksa-apparel-saudi-arabia-2832531) |
+| **ACWA Power** | Operations Manager | KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/operations-manager-acwa-power-saudi-arabia-2825407) |
+| **Lucid Motors** | Facilities Supervisor - Industrial Waste & WWTP | King Abdullah Economic City, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/facilities-supervisor-industrial-waste-and-wwtp-lucid-motors-king-abdullah-economic-city-2825150) |
 | **Havas** | Research Engineer | Al Khobar, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/research-engineer-havas-al-khobar-2823270) |
+| **TripleONE** | Junior Spring Boot Developer | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/junior-spring-boot-developer-tripleone-riyadh-w0-3395190) |
+| **Hanmiglobal Saudi** | Materials Engineer | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/materials-engineer-hanmiglobal-saudi-riyadh-w4-3166995) |
+| **Eastern Shamsa Contracting** | Engineer | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/engineer-eastern-shamsa-contracting-dammam-w1-3166256) |
+| **Saudi Recruit** | GC-MS analyst | Mecca, Makkah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/gc-ms-analyst-saudi-recruit-mecca-w6-3154517) |
+| **Bd** | Finance Controller, META - Connected Care | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/finance-controller-meta-connected-care-bd-riyadh-w0-3293236) |
+| **Dammah Jobs** | Senior Auditor | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-auditor-dammah-jobs-riyadh-w1-3394679) |
+| **Saudi Recruit** | Arab Internal Auditor | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/arab-internal-auditor-saudi-recruit-riyadh-w6-3154510) |
 | **ASMO** | Automation Implementation Manager | Dammam, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/automation-implementation-manager-asmo-saudi-arabia-2815876) |
+| **Rawabi Holding Company** | Coordinator - Business Excellence | Al Khobar, Khobar, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/coordinator-business-excellence-rawabi-holding-company-al-khobar-w1-3446742) |
 | **Egis Group** | Project Director | AlUla, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/project-director-egis-group-alula-2800055) |
-| **dell** | Senior Principal Engineer, Solutions Architecture | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-principal-engineer-solutions-architecture-dell-remote-w2-846518) |
-| **Robusta Technology Group** | Solutions Architect - Remote - Octopus by RTG | Remote, KSA | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/solutions-architect-remote-octopus-by-rtg-robusta-technology-group-remote-w2-3072247) |
-| **Linnk Group** | SAS ENGINEER | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/sas-engineer-linnk-group-dammam-w5-226700) |
+| **NAPCO** | PROCESS SPECIALIST | Jeddah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/process-specialist-napco-jeddah-2815883) |
+| **Chalhoub Group** | Stock Coordinator - Zimmermann - Westfield, Jeddah | Jeddah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/stock-coordinator-zimmermann-westfield-jeddah-chalhoub-group-jeddah-2808545) |
+| **Dammah Jobs** | Supply Chain Manager | Rābigh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/supply-chain-manager-dammah-jobs-r-bigh-w1-3394677) |
+| **UAE Hire Services** | Female Administrative Officer | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/female-administrative-officer-uae-hire-services-riyadh-w6-3154522) |
+| **ADES Global** | Offshore Installation Manager | Al Khobar, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/offshore-installation-manager-ades-global-saudi-arabia-2800760) |
+| **WSP** | BIM Coordinator | Riyadh, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/bim-coordinator-candidate-experience-site-tabuk-w4-5164) |
+| **WSP** | Roads & Civil Engineer | Jeddah, KSA | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/roads-and-civil-engineer-wsp-jeddah-w4-3100018) |
+| **Eastern Shamsa Contracting** | Safety Officer | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/safety-officer-eastern-shamsa-contracting-dammam-w1-3166813) |
+| **Eastern Shamsa Contracting** | Procurement Officer | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/procurement-officer-eastern-shamsa-contracting-dammam-w1-3166258) |
+| **Tarkeze** | Engineer | Riyadh, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/engineer-tarkeze-riyadh-w1-3166832) |
+| **Parker** | Engineer | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/engineer-parker-dammam-w1-3170903) |
 | **Halliburton** | Senior Well Engineer | Al Khobar, Khobar, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-well-engineer-halliburton-al-khobar-w5-1646620) |
 | **Halliburton** | Wireline Engineer | Al Khobar, Khobar, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/wireline-engineer-halliburton-al-khobar-w5-1646772) |
-| **ASMO** | IT Budget Analyst | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/it-budget-analyst-asmo-saudi-arabia-2596528) |
-| **Fa Epod Saasfaprod1** | Lead Specialist, Operational Risk | Riyadh, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-specialist-operational-risk-fa-epod-saasfaprod1-saudi-arabia-2815752) |
-| **RETAL** | Project Coordinator | KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/project-coordinator-retal-saudi-arabia-2815920) |
-| **Egis Group** | Architectural Design Manager | Jeddah, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/architectural-design-manager-egis-group-jeddah-w4-2676300) |
-| **ASMO** | Sourcing Analyst (Health, Safety & Environment) | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/sourcing-analyst-health-safety-and-environment-asmo-saudi-arabia-2596533) |
-| **Ecolab** | Field Service Representative (NWSU) | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/field-service-representative-nwsu-ecolab-dammam-w5-766494) |
-| **Georg Fischer Piping Systems** | Maintenance & Retrofit Proposal Engineer | Riyadh, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/maintenance-and-retrofit-proposal-engineer-georg-fischer-piping-systems-riyadh-w0-3035201) |
-| **Bechtel** | Project Controls - Cost | Al Khobar, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/project-controls-cost-bechtel-al-khobar-2493692) |
-| **ACWA Power** | Mechanical Engineer | KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/mechanical-engineer-acwa-power-saudi-arabia-2810931) |
-| **ACWA Power** | Shift in Charge | KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/shift-in-charge-acwa-power-saudi-arabia-2810927) |
-| **SRG** | Mechanical Trainer- SMP Opportunity with Saudi Aramco | KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/mechanical-trainer-smp-opportunity-with-saudi-aramco-srg-saudi-arabia-2590428) |
-| **SRG** | Safety Trainer - SMP Opportunity with Saudi Aramco | KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/safety-trainer-smp-opportunity-with-saudi-aramco-srg-saudi-arabia-2590431) |
-| **Calcattic** | Site Supervisor Diploma Holder | Riyadh, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/site-supervisor-diploma-holder-calcattic-riyadh-w5-1597699) |
-| **Bechtel** | Steel Detailing Lead | KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/steel-detailing-lead-bechtel-saudi-arabia-2493696) |
-| **Bechtel** | Landscape Architect (Expo) | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/landscape-architect-expo-bechtel-riyadh-2493694) |
-| **Lucidya** | AI Tech Lead | Remote, KSA | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-tech-lead-lucidya-remote-w2-2545479) |
-| **Havas** | SIS Engineer | Al Khobar, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/sis-engineer-havas-al-khobar-2496370) |
-| **Parsons** | Support Analyst - Digital Systems and Data Automation | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/support-analyst-digital-systems-and-data-automation-parsons-riyadh-w2-3098701) |
-| **TripleONE** | Portfolio Management | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/portfolio-management-tripleone-riyadh-w0-3022735) |
-| **Safe** | Sr. Manager, Risk Management | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/sr-manager-risk-management-safe-riyadh-2470627) |
-| **Nahdi** | Home Healthcare Category Senior Manager (2023878) | Jeddah, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/home-healthcare-category-senior-manager-2023878-nahdi-jeddah-2465028) |
-| **Nahdi** | Inbound Invoice Matching Senior Officer RYD (2023849) | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/inbound-invoice-matching-senior-officer-ryd-2023849-nahdi-riyadh-2465027) |
-| **Amazon** | Program Manager II, DEX, Amazon-Now | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/program-manager-ii-dex-amazon-now-amazon-riyadh-w8-3710875) |
-| **careers.serco.com** | Estimator | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/estimator-careers-serco-com-riyadh-w9-2744570) |
-| **Goodera** | Riyadh, Saudi Arabia: Freelance \| (Corporate) Event Host | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/riyadh-saudi-arabia-freelance-corporate-event-host-goodera-riyadh-2491745) |
-| **Ericsson** | Viavi System Technical Engineer | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/viavi-system-technical-engineer-ericsson-riyadh-w1-2726422) |
-| **Linxon India Engineering** | Resident Engineer | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/resident-engineer-atkinsrealis-saudi-arabia-w0-2964818) |
-| **Amazon** | 2027 WHS Intern | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/2027-whs-intern-amazon-riyadh-w8-3710876) |
-| **H. M. Al Rugaib & Sons Trading Co** | Business Analyst | Al Khobar, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/business-analyst-h-m-al-rugaib-and-sons-trading-co-al-khobar-w10-3977766) |
-| **H. M. Al Rugaib & Sons Trading Co** | E-commerce Data Analyst | Al Khobar, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/e-commerce-data-analyst-h-m-al-rugaib-and-sons-trading-co-al-khobar-w10-3977767) |
-| **Novo Nordisk** | Sr Manager Consumer Insights & Analytics | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/sr-manager-consumer-insights-and-analytics-novo-nordisk-riyadh-2483574) |
-| **Egis Group** | Risk Management Specialist | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/risk-management-specialist-egis-group-riyadh-w4-2601733) |
-| **Fa Etiv Saasfaprod1** | Internal Audit Manager | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/internal-audit-manager-fa-etiv-saasfaprod1-riyadh-2473897) |
-| **athGADLANG** | Accountant | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/accountant-athgadlang-riyadh-w7-2979175) |
-| **CTS Group** | Project Manager | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/project-manager-cts-group-riyadh-w4-2602035) |
-| **ACWA Power** | Mechanical Technician | KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/mechanical-technician-acwa-power-saudi-arabia-2435551) |
-| **Lucid Motors** | Workshop Supervisor | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/workshop-supervisor-lucid-motors-riyadh-2411173) |
+| **Halliburton** | Engineer Professional, Assoc | Al Khobar, Khobar, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/engineer-professional-assoc-halliburton-al-khobar-w5-1646853) |
+| **Core Edge** | Engineer | Al Khobar, KSA | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/engineer-core-edge-al-khobar-w1-3171729) |
+| **Titan Contracting Company** | Project Controls Analyst | Dammam, KSA | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/project-controls-analyst-titan-contracting-company-dammam-w1-3166828) |
 
 <p align="right"><a href="#gulf-uae-dubai-saudi--qatar-jobs-2026">↑ Back to top</a></p>
 
@@ -336,38 +339,51 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **AccorHotel** | Bar Supervisor | Doha, Qatar | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/bar-supervisor-accorhotel-doha-2799579) |
+| **Algosystems W.L.L** | QA/QC Engineer | Doha, Qatar | Visa · QAR 8,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/qa-qc-engineer-algosystems-w-l-l-doha-w8-3878811) |
+| **Sidra** | Unit Clerk | Qatar | Visa | Dec 29 | [Apply →](https://tivrin.com/jobs/unit-clerk-sidra-qatar-2971726) |
+| **Milaha** | Coordinator - Land Transport (6 Months Contract) | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/coordinator-land-transport-6-months-contract-milaha-qatar-2826560) |
+| **Routed AI** | وظيفة شريك تطوير أعمال عن بعد لدي Routed AI - خليجي | Remote, Qatar | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/routed-ai-routed-ai-remote-w4-2897213) |
+| **TRT** | وظيفة مهندس تقنية معلومات لخدمات الدعم العالمية عن بعد لدي TRT - خليجي | Remote, Qatar | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/trt-trt-remote-w4-2897212) |
+| **Arbolus** | وظيفة رئيس مشتريات طاقة لمكالمات استشارية عن بعد دوام جزئي لدي Arbolus - خليجي | Remote, Qatar | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/arbolus-arbolus-remote-w4-2897209) |
+| **Great Place To Work Middle East** | وظيفة تنفيذي ارتباط استراتيجي عن بعد لدي Great Place To Work Middle East -… | Remote, Qatar | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/great-place-to-work-middle-east-great-place-to-work-middle-east-remote-w4-2897206) |
+| **TweezGroup** | وظيفة مدير مشاريع عن بعد لدي TweezGroup - خليجي | Remote, Qatar | Remote · Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/tweezgroup-tweezgroup-remote-w4-2897205) |
+| **Prodesigners Consultancy** | Architect | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/architect-prodesigners-consultancy-doha-w5-2128974) |
+| **Nair Systems** | Salesforce Enterprise Architect | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/salesforce-enterprise-architect-nair-systems-doha-w11-2651706) |
+| **Prodesigners Consultancy** | GSAS Specialist / Sustainability Consultant (GORD Certified) | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/gsas-specialist-sustainability-consultant-gord-certified-prodesigners-consultancy-doha-w5-2129432) |
+| **Mosafer Trading and Transportation** | Fleet Supervisor | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/fleet-supervisor-mosafer-trading-and-transportation-doha-w5-2128967) |
+| **Prodesigners Consultancy** | Stakeholder Coordinator | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/stakeholder-coordinator-prodesigners-consultancy-doha-w5-2129431) |
+| **Marine Company** | Marine - Captain | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/marine-captain-marine-company-doha-w5-2129439) |
+| **Acciona Facility Middle East** | Procurement Intern | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/procurement-intern-acciona-facility-middle-east-doha-w5-2129444) |
+| **Adk food factory** | Storekeeper | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/storekeeper-adk-food-factory-doha-w5-2129445) |
+| **Employer not named (jobqatar.qa)** | Senior Executive Secretary to CEO | Doha, Qatar | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-executive-secretary-to-ceo-employer-not-named-jobqatar-qa-doha-w11-2550812) |
+| **Adam Technical Services** | Fire Protection Technician (Piping & Cabling) | Doha, Qatar | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/fire-protection-technician-piping-and-cabling-adam-technical-services-doha-w5-2128966) |
+| **Storio Tech** | وظيفة مطوّر برمجيات متكامل عن بعد دوام جزئي لدي Storio Tech - خليجي | Remote, Qatar | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/storio-tech-storio-tech-remote-w4-2895075) |
+| **Pavago** | وظيفة ممثل تطوير مبيعات عن بعد لدي Pavago - خليجي | Remote, Qatar | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/pavago-pavago-remote-w4-2895069) |
+| **AIQU** | وظيفة مختص تطوير أعمال رقمي وخبير موضوع عن بعد لدي AIQU - خليجي | Remote, Qatar | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/aiqu-aiqu-remote-w4-2895068) |
+| **Volga Partners** | وظيفة خبير ضرائب ومحاسبة وتدقيق لتقييم الذكاء الاصطناعي عن بعد لدي Volga… | Remote, Qatar | Remote · Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/volga-partners-volga-partners-remote-w4-2895073) |
+| **Sidra** | Research Specialist II (Zebrafish Core Facility) | Qatar | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/research-specialist-ii-zebrafish-core-facility-sidra-qatar-2595239) |
 | **Milaha** | Agency Planner | Doha, Qatar | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/agency-planner-milaha-qatar-2814959) |
-| **Swan Global WLL** | Procurement Manager - Offshore EPC Project | Remote, Qatar | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/procurement-manager-offshore-epc-project-swan-global-wll-remote-w2-2576925) |
+| **Swan Global WLL** | Chief Technology Officer | Remote, Qatar | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/chief-technology-officer-swan-global-wll-remote-w2-2576891) |
+| **Swan Global WLL** | Full Stack Engineer | Remote, Qatar | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-swan-global-wll-remote-w2-2576784) |
 | **Swan Global WLL** | Quality Assurance / Quality Control Engineer | Remote, Qatar | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/quality-assurance-quality-control-engineer-swan-global-wll-remote-w2-2577053) |
-| **Havas** | Marketing Specialist | Muharraq, Bahrain | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/marketing-specialist-havas-muharraq-2823271) |
-| **Dhl Group** | Flight Dispatcher | Al Muharraq, Bahrain | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/flight-dispatcher-dhl-group-al-muharraq-2817773) |
-| **Aster DM Healthcare** | Associate.Operations.Aster Hospital - Ibri | ‘Ibrī, Oman | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-operations-aster-hospital-ibri-aster-dm-healthcare-ibr-2824008) |
-| **Aster DM Healthcare** | Associate.MEP.Aster Hospital-Ibri | ‘Ibrī, Oman | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-mep-aster-hospital-ibri-aster-dm-healthcare-ibr-2824007) |
+| **EGIS** | Architect – Doha job in Doha at Egis - Sha5r | Doha, Qatar | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/architect-doha-job-in-doha-at-egis-sha5r-egis-doha-w6-2758324) |
+| **World Multinational Immigration & Business...** | immigration Slaes Consultant | Doha, Qatar | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/immigration-slaes-consultant-world-multinational-immigration-and-business-doha-w5-2131594) |
+| **NeXTfairs** | Project Coordinator – Doha job in Doha at NeXTfairs - Sha5r | Doha, Qatar | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/project-coordinator-doha-job-in-doha-at-nextfairs-sha5r-nextfairs-doha-w6-2758335) |
+| **Egis Group** | Storekeeper – Lusail job in Lusail at Egis Group - Sha5r | Lusail, Qatar | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/storekeeper-lusail-job-in-lusail-at-egis-group-sha5r-egis-group-lusail-w6-2758319) |
+| **stareuro group** | ESW SALT FACTORY - PRODUCTION MANAGER - ALBANIA | Doha, Qatar | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/esw-salt-factory-production-manager-albania-stareuro-group-doha-w5-2131601) |
+| **SPIE Global Services Energy** | Foreman – Ras Laffan job in Ras Laffan at SPIE Global Services Energy - Sha5r | Ras Laffan, Qatar | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/foreman-ras-laffan-job-in-ras-laffan-at-spie-global-services-energy-sha5r-spie-global-services-e-w6-2758321) |
+| **Cre8Trends** | Full-Stack Engineer – Digital Projects | Remote, Qatar | Remote · Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-digital-projects-cre8trends-remote-w2-3563669) |
+| **Cre8Trends** | Full-Stack Alchemist | Remote, Qatar | Remote · Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/full-stack-alchemist-cre8trends-remote-w2-3563665) |
+| **Softqu Innovation Hub** | وظيفة ممثل مبيعات وتطوير أعمال عن بعد لدي Softqu Innovation Hub - خليجي | Remote, Qatar | Remote · Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/softqu-innovation-hub-softqu-innovation-hub-remote-w4-2891684) |
 | **ATOMS Careers page** | Facility Manager | Doha, Qatar | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/facility-manager-atoms-careers-page-doha-2485398) |
-| **AccorHotel** | Front Office Shift Leader | Manama, Bahrain | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/front-office-shift-leader-accorhotel-manama-w4-2675676) |
-| **Hire Fellows** | Technical Builder | Manama, Bahrain | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/technical-builder-hire-fellows-manama-w4-2676274) |
-| **Radisson Hotel Group** | Assistant Executive Housekeeper | Sohar, Oman | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/assistant-executive-housekeeper-radisson-hotel-group-sohar-w4-2675187) |
-| **Aster DM Healthcare** | Staff Nurse - Labour Ward - Aster Hospital, Sohar | Sohar, Oman | Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/staff-nurse-labour-ward-aster-hospital-sohar-aster-dm-healthcare-sohar-2807640) |
+| **Qatar National Import and Export Co.** | Data Entry Operator job in Doha - Sha5r | Doha, Qatar | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/data-entry-operator-job-in-doha-sha5r-qatar-national-import-and-export-co-doha-w6-2818641) |
+| **Sidra** | Engineer - Clinical Systems | Qatar | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/engineer-clinical-systems-sidra-qatar-2470460) |
+| **EY** | EY Doha GCR Senior Consultant – Doha (EY) job in Doha at EY - Sha5r | Doha, Qatar | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/ey-doha-gcr-senior-consultant-doha-ey-job-in-doha-at-ey-sha5r-ey-doha-w6-2818181) |
 | **TripleONE** | Data Entry Operator | Doha, Qatar | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/data-entry-operator-tripleone-doha-w0-3022744) |
-| **Signature Work Abroad** | Office Administrator Administrative Clerk | Doha, Qatar | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/office-administrator-administrative-clerk-signature-work-abroad-doha-w2-3165409) |
 | **QF** | 100000000240.Facilities Coordination Officer | Doha, Qatar | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/100000000240-facilities-coordination-officer-qf-qatar-2473814) |
-| **TripleONE** | Planner | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/planner-tripleone-manama-w0-3040021) |
-| **Employer not named (HireLebanese)** | General Manager | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/general-manager-employer-not-named-hirelebanese-manama-w1-2944699) |
-| **Brass Monkey Bahrain** | Restaurant Operations Staff | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/restaurant-operations-staff-brass-monkey-bahrain-manama-w8-3742304) |
-| **ERA Projects** | Construction Purchasing Officer | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/construction-purchasing-officer-era-projects-manama-w8-3742305) |
-| **ERA Projects** | Site Store Officer | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/site-store-officer-era-projects-manama-w8-3742306) |
-| **ERA Projects** | MEP Construction Supervisor | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/mep-construction-supervisor-era-projects-manama-w8-3742307) |
-| **Skyrise Enterprises** | Hospitality Team Leader | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/hospitality-team-leader-skyrise-enterprises-manama-w8-3742311) |
-| **Skyrise Enterprises** | Hospitality Supervisor | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/hospitality-supervisor-skyrise-enterprises-manama-w8-3742312) |
-| **Skyrise Enterprises** | Catering & Banquet Staff | Manama, Bahrain | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/catering-and-banquet-staff-skyrise-enterprises-manama-w8-3742313) |
-| **NES Fircroft** | Senior Field Operator | Muscat, Oman | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-field-operator-nes-fircroft-muscat-w1-2911178) |
-| **NES Fircroft** | Senior Panel Operator | Muscat, Oman | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-panel-operator-nes-fircroft-muscat-w1-2911179) |
-| **Voltech** | Pipe Fabricator | Muscat, Oman | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/pipe-fabricator-voltech-muscat-w1-2911180) |
-| **Voltech** | Pipe Fitter | Muscat, Oman | Visa | Dec 26 | [Apply →](https://tivrin.com/jobs/pipe-fitter-voltech-muscat-w1-2911181) |
-| **Madre Integrated Engineering** | Coordinator - Patient and Community Engagement | Doha, Qatar | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/coordinator-patient-and-community-engagement-madre-integrated-engineering-doha-w0-2915577) |
-| **Apparel** | Assistant - Inventory Control | Doha, Qatar | Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/assistant-inventory-control-apparel-doha-2467809) |
-| **Savills Middle East** | Commercial Leasing Agent | Muscat, Oman | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/commercial-leasing-agent-savills-middle-east-muscat-2483981) |
+| **Madre Integrated Engineering** | Senior Oracle APEX Developer | Doha, Qatar | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/senior-oracle-apex-developer-madre-integrated-engineering-doha-w0-2915575) |
+| **Milaha** | System Engineer - Vessels | Doha, Qatar | Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/system-engineer-vessels-milaha-qatar-2463780) |
+| **QatarEnergy LNG** | Maintenance Excellence Specialist – Ras Laffan (QatarEnergy LNG) job in… | Ras Laffan, Qatar | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/maintenance-excellence-specialist-ras-laffan-qatarenergy-lng-job-in-ras-laffan-at-qatarenergy-ln-w6-2816657) |
 
 <p align="right"><a href="#gulf-uae-dubai-saudi--qatar-jobs-2026">↑ Back to top</a></p>
 
